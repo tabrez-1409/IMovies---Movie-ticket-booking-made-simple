@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c140d" />
+      <stop offset="55%" stop-color="#451a03" />
+      <stop offset="100%" stop-color="#0c0a09" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)" />
+  <circle cx="200" cy="215" r="105" fill="none" stroke="#f59e0b" stroke-width="2" opacity="0.45" />
+  <circle cx="200" cy="215" r="78" fill="none" stroke="#fbbf24" stroke-width="1.5" opacity="0.35" />
+  <path d="M190 140 L190 265 M210 140 L210 265 M165 180 C165 150, 235 150, 235 180 C235 210, 165 215, 165 250 C165 285, 235 285, 235 250" fill="none" stroke="#fcd34d" stroke-width="5" stroke-linecap="round" />
+  <text x="200" y="455" text-anchor="middle" fill="#fef3c7" font-family="Georgia, serif" font-size="28" font-weight="bold" letter-spacing="2">THE LAST</text>
+  <text x="200" y="495" text-anchor="middle" fill="#fbbf24" font-family="Georgia, serif" font-size="32" font-weight="bold" letter-spacing="3">SYMPHONY</text>
+  <text x="200" y="545" text-anchor="middle" fill="#d6d3d1" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">DRAMA • MUSIC</text>
+</svg>

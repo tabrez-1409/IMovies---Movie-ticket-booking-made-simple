@@ -1,0 +1,157 @@
+:root {
+  --imovies-primary: #dc3545;
+  --imovies-dark: #0f172a;
+  --imovies-surface: #ffffff;
+  --imovies-muted: #64748b;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #1e293b;
+  min-height: 100vh;
+}
+
+.imovies-navbar {
+  background-color: var(--imovies-dark);
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.18);
+}
+
+.imovies-hero {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 65%, #7f1d1d 100%);
+  color: #ffffff;
+  border-radius: 1rem;
+}
+
+.movie-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+.movie-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+}
+
+.movie-poster-wrapper {
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  background-color: #0f172a;
+}
+
+.movie-poster-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.movie-detail-poster {
+  width: 100%;
+  max-width: 340px;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 0.75rem;
+  box-shadow: 0 16px 32px rgba(15, 23, 42, 0.2);
+}
+
+.showtime-btn {
+  min-width: 155px;
+  text-align: left;
+  transition: all 0.15s ease;
+}
+
+.showtime-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Theater Screen & Seat Map */
+.cinema-screen {
+  height: 14px;
+  width: 78%;
+  max-width: 480px;
+  margin: 0 auto 0.5rem;
+  background: linear-gradient(to bottom, #94a3b8, #cbd5e1);
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  box-shadow: 0 6px 18px rgba(100, 116, 139, 0.35);
+}
+
+.seat-grid-scroll {
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  margin-bottom: 0.5rem;
+  min-width: max-content;
+}
+
+.seat-row-label {
+  width: 24px;
+  font-weight: 700;
+  color: #475569;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+.seat-btn {
+  width: 38px;
+  height: 36px;
+  border-radius: 0.45rem 0.45rem 0.25rem 0.25rem;
+  border: 1.5px solid #cbd5e1;
+  background-color: #ffffff;
+  color: #1e293b;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.seat-btn:hover:not(:disabled) {
+  border-color: #198754;
+  background-color: #e8f5e9;
+  transform: scale(1.05);
+}
+
+.seat-btn.seat-selected {
+  background-color: #198754;
+  border-color: #157347;
+  color: #ffffff;
+}
+
+.seat-btn.seat-booked {
+  background-color: #cbd5e1;
+  border-color: #94a3b8;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+.seat-btn.seat-held {
+  background-color: #fef3c7;
+  border-color: #f59e0b;
+  color: #92400e;
+  cursor: not-allowed;
+}
+
+.seat-aisle-gap {
+  margin-right: 1rem;
+}
+
+.seat-legend-box {
+  width: 20px;
+  height: 20px;
+  border-radius: 0.3rem;
+  display: inline-block;
+  border: 1.5px solid #cbd5e1;
+}
+
+.booking-code-pill {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  letter-spacing: 0.05em;
+}

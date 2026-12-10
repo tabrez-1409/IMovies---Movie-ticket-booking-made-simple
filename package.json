@@ -1,0 +1,13 @@
+{
+  "name": "imovies-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IMovies – Movie Ticket Booking System (MERN Stack)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "start:backend": "npm --prefix backend start",
+    "start:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed"
+  }
+}

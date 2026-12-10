@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0369a1" />
+      <stop offset="60%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)" />
+  <circle cx="290" cy="125" r="42" fill="#fde047" opacity="0.9" />
+  <path d="M75 265 Q100 225 145 240 Q175 205 225 225 Q265 210 295 245 Q330 250 325 280 L80 280 Z" fill="#f8fafc" opacity="0.92" />
+  <path d="M120 315 Q160 285 205 305 Q250 280 285 320 Z" fill="#bae6fd" opacity="0.7" />
+  <text x="200" y="455" text-anchor="middle" fill="#f0f9ff" font-family="Arial, sans-serif" font-size="28" font-weight="bold" letter-spacing="2">CLOUDBURST</text>
+  <text x="200" y="495" text-anchor="middle" fill="#fde047" font-family="Arial, sans-serif" font-size="30" font-weight="bold" letter-spacing="3">KINGDOM</text>
+  <text x="200" y="545" text-anchor="middle" fill="#bae6fd" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">ANIMATION • ADVENTURE</text>
+</svg>

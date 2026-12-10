@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)" />
+  <polygon points="200,90 300,210 200,330 100,210" fill="none" stroke="#10b981" stroke-width="4" opacity="0.7" />
+  <polygon points="200,125 270,210 200,295 130,210" fill="#10b981" opacity="0.18" />
+  <circle cx="200" cy="210" r="18" fill="#34d399" />
+  <text x="200" y="455" text-anchor="middle" fill="#ecfdf5" font-family="Arial, sans-serif" font-size="32" font-weight="bold" letter-spacing="3">SHADOW</text>
+  <text x="200" y="495" text-anchor="middle" fill="#34d399" font-family="Arial, sans-serif" font-size="30" font-weight="bold" letter-spacing="3">PROTOCOL</text>
+  <text x="200" y="545" text-anchor="middle" fill="#94a3b8" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">ACTION • ESPIONAGE</text>
+</svg>
