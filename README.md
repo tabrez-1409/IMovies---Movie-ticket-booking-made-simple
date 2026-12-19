@@ -25,7 +25,7 @@ A full-stack **MERN** (MongoDB, Express.js, React.js, Node.js) movie ticket book
 │   ├── .env.example
 │   └── package.json
 ├── frontend/
-│   ├── public/posters/    # Local SVG movie posters
+│   ├── public/posters/    # Movie poster thumbnails
 │   ├── src/
 │   │   ├── api/client.js
 │   │   ├── components/    # Navbar, MovieCard, ProtectedRoute

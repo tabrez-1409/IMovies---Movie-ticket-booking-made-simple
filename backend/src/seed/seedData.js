@@ -5,6 +5,7 @@ import mongoose from 'mongoose';
 import { connectDB } from '../config/db.js';
 import Movie from '../models/Movie.js';
 import Showtime from '../models/Showtime.js';
+import Booking from '../models/Booking.js';
 
 const getUpcomingDateStrings = (daysCount = 3) => {
   const dates = [];
@@ -22,88 +23,88 @@ const getUpcomingDateStrings = (daysCount = 3) => {
 
 const MOVIES_SEED = [
   {
-    title: 'Galactic Horizon',
+    title: '3 Idiots',
     description:
-      'When a deep-space relay goes dark beyond Neptune, Commander Elena Vance leads a four-person rescue crew into an uncharted gravitational anomaly where time moves differently.',
-    genre: 'Sci-Fi',
-    duration: 142,
-    language: 'English',
-    releaseDate: new Date('2026-11-14'),
-    rating: 'PG-13',
-    score: 8.7,
-    director: 'Marcus Vance',
-    cast: ['Clara Chen', 'Liam Thorne', 'Nadia Okafor', 'David Park'],
-    posterUrl: '/posters/galactic-horizon.svg',
+      'Two friends embark on a quest across India to find their long-lost college companion who once inspired them to think differently about life, friendship, and success.',
+    genre: 'Comedy',
+    duration: 170,
+    language: 'Hindi',
+    releaseDate: new Date('2009-12-25'),
+    rating: 'U/A',
+    score: 8.4,
+    director: 'Rajkumar Hirani',
+    cast: ['Aamir Khan', 'R. Madhavan', 'Sharman Joshi', 'Kareena Kapoor'],
+    posterUrl: '/posters/3-idiots.jpg',
   },
   {
-    title: 'Crimson Alley',
+    title: 'Dangal',
     description:
-      'An investigative journalist uncovers a decades-old cipher hidden inside city transit records, forcing her to outmaneuver a shadowy syndicate before dawn.',
-    genre: 'Thriller',
-    duration: 118,
-    language: 'English',
-    releaseDate: new Date('2026-11-28'),
-    rating: 'R',
-    score: 8.3,
-    director: 'Sofia Navarro',
-    cast: ['Maya Lin', 'Julian Mercer', 'Tomasz Nowak'],
-    posterUrl: '/posters/crimson-alley.svg',
-  },
-  {
-    title: 'The Last Symphony',
-    description:
-      'A celebrated cellist losing her hearing collaborates with a young street composer to stage one unforgettable concert at the historic Grand Conservatory.',
+      'Former wrestler Mahavir Singh Phogat trains his daughters Geeta and Babita against all odds to become India’s first world-class female wrestlers on the international stage.',
     genre: 'Drama',
-    duration: 126,
-    language: 'English',
-    releaseDate: new Date('2026-10-22'),
-    rating: 'PG',
-    score: 8.9,
-    director: 'Arthur Pendelton',
-    cast: ['Elena Rostova', 'Noah Sterling', 'Hannah Brooks'],
-    posterUrl: '/posters/last-symphony.svg',
+    duration: 161,
+    language: 'Hindi',
+    releaseDate: new Date('2016-12-23'),
+    rating: 'U',
+    score: 8.3,
+    director: 'Nitesh Tiwari',
+    cast: ['Aamir Khan', 'Fatima Sana Shaikh', 'Sanya Malhotra', 'Sakshi Tanwar'],
+    posterUrl: '/posters/dangal.jpg',
   },
   {
-    title: 'Shadow Protocol',
+    title: 'Dilwale Dulhania Le Jayenge',
     description:
-      'After an encrypted satellite key is stolen during an international summit, two rival agents must forge an uneasy alliance across three continents.',
-    genre: 'Action',
-    duration: 134,
-    language: 'English',
-    releaseDate: new Date('2026-12-01'),
-    rating: 'PG-13',
-    score: 8.1,
-    director: 'Kenji Takahashi',
-    cast: ['Devon Cross', 'Aria Kapoor', 'Victor Solis'],
-    posterUrl: '/posters/shadow-protocol.svg',
-  },
-  {
-    title: 'Starlight Express',
-    description:
-      'Two strangers stranded by a winter storm in a mountain railway station swap stories and discover their lives have been intertwined for years.',
+      'Raj and Simran meet during a summer Eurail trip across Europe and fall in love, leading Raj to travel to Punjab to win over her traditional family.',
     genre: 'Romance',
-    duration: 109,
-    language: 'English',
-    releaseDate: new Date('2026-11-05'),
-    rating: 'PG',
-    score: 7.9,
-    director: 'Claire Moreau',
-    cast: ['Sophie Laurent', 'Daniel Reyes', 'Mina Patel'],
-    posterUrl: '/posters/starlight-express.svg',
+    duration: 189,
+    language: 'Hindi',
+    releaseDate: new Date('1995-10-20'),
+    rating: 'U',
+    score: 8.0,
+    director: 'Aditya Chopra',
+    cast: ['Shah Rukh Khan', 'Kajol', 'Amrish Puri', 'Farida Jalal'],
+    posterUrl: '/posters/ddlj.jpg',
   },
   {
-    title: 'Cloudburst Kingdom',
+    title: 'Andhadhun',
     description:
-      'A spirited young cartographer and her clockwork owl set sail across floating sky islands to restore the wind turbines before the autumn gale arrives.',
-    genre: 'Animation',
-    duration: 102,
-    language: 'English',
-    releaseDate: new Date('2026-12-04'),
-    rating: 'G',
-    score: 8.6,
-    director: 'Hana Sato',
-    cast: ['Emily Park', 'Samir Verma', 'Grace Holloway'],
-    posterUrl: '/posters/cloudburst-kingdom.svg',
+      'A talented pianist pretending to be blind becomes entangled in a web of unexpected crimes and shifting loyalties after witnessing a murder.',
+    genre: 'Thriller',
+    duration: 139,
+    language: 'Hindi',
+    releaseDate: new Date('2018-10-05'),
+    rating: 'U/A',
+    score: 8.2,
+    director: 'Sriram Raghavan',
+    cast: ['Ayushmann Khurrana', 'Tabu', 'Radhika Apte', 'Anil Dhawan'],
+    posterUrl: '/posters/andhadhun.jpg',
+  },
+  {
+    title: 'Jawan',
+    description:
+      'A man driven by a personal vendetta sets out to rectify societal wrongs alongside a team of skilled women, confronting a ruthless arms dealer and his own past.',
+    genre: 'Action',
+    duration: 169,
+    language: 'Hindi',
+    releaseDate: new Date('2023-09-07'),
+    rating: 'U/A',
+    score: 7.5,
+    director: 'Atlee',
+    cast: ['Shah Rukh Khan', 'Nayanthara', 'Vijay Sethupathi', 'Deepika Padukone'],
+    posterUrl: '/posters/jawan.jpg',
+  },
+  {
+    title: 'Krrish',
+    description:
+      'Krishna, raised in the hills with extraordinary inherited abilities, travels to Singapore to follow his love and rises as a masked superhero when a scientist’s invention threatens humanity.',
+    genre: 'Sci-Fi',
+    duration: 154,
+    language: 'Hindi',
+    releaseDate: new Date('2006-06-23'),
+    rating: 'U',
+    score: 6.5,
+    director: 'Rakesh Roshan',
+    cast: ['Hrithik Roshan', 'Priyanka Chopra', 'Rekha', 'Naseeruddin Shah'],
+    posterUrl: '/posters/krrish.jpg',
   },
 ];
 
@@ -155,6 +156,7 @@ if (isDirectRun) {
   (async () => {
     try {
       await connectDB();
+      await Booking.deleteMany({});
       await Movie.deleteMany({});
       await Showtime.deleteMany({});
       await seedDatabaseIfEmpty();

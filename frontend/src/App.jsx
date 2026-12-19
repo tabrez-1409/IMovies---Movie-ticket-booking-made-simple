@@ -36,7 +36,7 @@ export default function App() {
           <footer className="bg-dark text-secondary py-3 mt-5">
             <div className="container d-flex flex-wrap justify-content-between align-items-center small">
               <span>IMovies – Movie Ticket Booking System</span>
-              <span>MERN Stack • Real-Time Seat Booking</span>
+              <span>IMovies @ All Copyright reserve</span>
             </div>
           </footer>
         </div>

@@ -54,7 +54,7 @@ export default function LoginPage() {
                     id="loginEmail"
                     type="email"
                     className="form-control"
-                    placeholder="you@example.com"
+                    placeholder="Email"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     required
